@@ -1,1 +1,10 @@
 Public video files for CoreMemoryTales Instagram posts.
+
+## New episode workflow
+
+1. Add an end card before uploading:
+   - Not the last episode in the run: `tools/add_endcard.sh epN-x.mp4 out.mp4 "PART N+1 TOMORROW" "Follow so you don't miss it"`
+   - Last episode in the run: `tools/add_endcard.sh epN-x.mp4 out.mp4 "MORE EPISODES SOON" "Follow @corememorytales"`
+2. Replace the episode file with `out.mp4` and push to `main`.
+3. Caption = the story prompt + one easy question viewers can answer in a comment, then the hashtag line (5 hashtags max), for example:
+   `In this town, every tooth you lose grants a wish 🦷✨ What would you wish for?`
