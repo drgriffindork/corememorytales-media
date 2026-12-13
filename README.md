@@ -9,3 +9,4 @@ Public video files for CoreMemoryTales Instagram posts.
 2. Replace the episode file with `out.mp4` and push to `main`.
 3. Caption = the story prompt + one easy question viewers can answer in a comment, then the hashtag line (5 hashtags max), for example:
    `In this town, every tooth you lose grants a wish 🦷✨ What would you wish for?`
+4. Add the episode to `queue.md` (file, caption, tags). The daily task posts the next unposted entry automatically.
