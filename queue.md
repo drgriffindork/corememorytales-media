@@ -8,10 +8,10 @@ Format (one blank line between entries):
 ```
 file: epN-name.mp4
 caption: In this town, ... One easy question?
-tags: #roblox #robloxstory #foryoupage #reels
+tags: #roblox #robloxstory #foryoupage #reels #inthistown
 ```
 
-Max 5 hashtags.
+Max 5 hashtags, with #inthistown always last.
 
 ## Queue
 
