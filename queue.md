@@ -15,3 +15,7 @@ Max 5 hashtags, with #inthistown always last.
 
 ## Queue
 
+
+file: ep11-pets.mp4
+caption: In this town, pets can text you, but they only speak brainrot. Would you put your pet on silent?
+tags: #roblox #robloxstory #foryoupage #reels #inthistown
