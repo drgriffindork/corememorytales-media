@@ -19,3 +19,7 @@ Max 5 hashtags, with #inthistown always last.
 file: ep11-pets.mp4
 caption: In this town, pets can text you, but they only speak brainrot. Would you put your pet on silent?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
+
+file: ep12-rewind.mp4
+caption: In this town, you get one rewind a day. What would you use yours on?
+tags: #roblox #robloxstory #foryoupage #reels #inthistown
