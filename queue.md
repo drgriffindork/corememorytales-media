@@ -45,11 +45,6 @@ approved: #8
 caption: In this town, if you say "lock in," a glowing box locks you in until the job is done. What would you lock in on?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
-file: ep18-santa.mp4
-approved: #21
-caption: In this town, Santa reads everybody's wishlist out loud on the giant screen. What would yours say?
-tags: #roblox #robloxstory #foryoupage #reels #inthistown
-
 file: ep20-unc.mp4
 approved: #14
 caption: In this town, every time someone calls you "unc," you get a year older. Who in your life is the biggest unc?

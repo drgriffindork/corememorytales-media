@@ -44,12 +44,6 @@ title: In this town, if you say "lock in" you get locked in a box #shorts
 description: In this town, if you say "lock in," a glowing box locks you in until the job is done. What would you lock in on? #inthistown #robloxstory #storytime #shorts #CoreMemoryTales
 tags: in this town, roblox story, roblox, storytime, lock in, focus, homework, little brother, broccoli, family dinner, funny shorts, roblox animation, core memory tales, shorts
 
-file: ep18-santa.mp4
-approved: #21
-title: In this town, Santa reads everybody's wishlist on the giant screen #shorts
-description: In this town, Santa reads everybody's wishlist out loud on the giant screen. What would yours say? #inthistown #robloxstory #storytime #shorts #CoreMemoryTales
-tags: in this town, roblox story, roblox, storytime, christmas, santa, wish list, jumbotron, firefighter, holiday, funny shorts, roblox animation, core memory tales, shorts
-
 file: ep19-creek.mp4
 approved: #19
 title: In this town, the creek keeps your secrets #shorts
