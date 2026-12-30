@@ -41,49 +41,61 @@ caption: In this town, when somebody lies, everybody around them does the scuba.
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep17-lockin.mp4
+approved: #8
 caption: In this town, if you say "lock in," a glowing box locks you in until the job is done. What would you lock in on?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep18-santa.mp4
+approved: #21
 caption: In this town, Santa reads everybody's wishlist out loud on the giant screen. What would yours say?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep20-unc.mp4
+approved: #14
 caption: In this town, every time someone calls you "unc," you get a year older. Who in your life is the biggest unc?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep21-fanum.mp4
+approved: #10
 caption: In this town, the fanum tax is the law. One bite, every time. Where would you hide your cake?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep22-npc.mp4
+approved: #11
 caption: In this town, say the same thing three times and you turn into an NPC. What quest would you give him?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep24-main.mp4
+approved: #17
 caption: In this town, one random person a day gets main character music. Would you want it to be you?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep25-quest.mp4
+approved: #18
 caption: In this town, grown-ups give you real side quests with real rewards. What would you trade a cookie for?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep26-cook.mp4
+approved: #20
 caption: In this town, "let him cook" means nobody can stop him. Would you eat the cereal turkey?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep27-resolve.mp4
+approved: #12
 caption: In this town, break your New Year's resolution and a referee shows up. What's your resolution?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep28-delulu.mp4
+approved: #13
 caption: In this town, if you're delulu enough, it comes true. What would you believe hard enough?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep29-freeze.mp4
+approved: #16
 caption: In this town, brain freeze freezes your whole body for ten seconds. Could you win the ice cream contest?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
 file: ep30-giving.mp4
+approved: #15
 caption: In this town, say "it's giving" anything and it shows up. What would you make it give?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
