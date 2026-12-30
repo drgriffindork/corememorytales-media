@@ -49,6 +49,7 @@ description: In this town, Santa reads everybody's wishlist out loud on the gian
 tags: in this town, roblox story, roblox, storytime, christmas, santa, wish list, jumbotron, firefighter, holiday, funny shorts, roblox animation, core memory tales, shorts
 
 file: ep19-creek.mp4
+approved: #19
 title: In this town, the creek keeps your secrets #shorts
 description: In this town, there's a creek that keeps your secrets. What would you whisper to it? #inthistown #robloxstory #storytime #shorts #CoreMemoryTales
 tags: in this town, roblox story, roblox, storytime, creek, secrets, quiet on the creek, little sister, bake sale, winter, funny shorts, roblox animation, core memory tales, shorts

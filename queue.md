@@ -48,10 +48,6 @@ file: ep18-santa.mp4
 caption: In this town, Santa reads everybody's wishlist out loud on the giant screen. What would yours say?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
 
-file: ep19-creek.mp4
-caption: In this town, there's a creek that keeps your secrets. What would you whisper to it?
-tags: #roblox #robloxstory #foryoupage #reels #inthistown
-
 file: ep20-unc.mp4
 caption: In this town, every time someone calls you "unc," you get a year older. Who in your life is the biggest unc?
 tags: #roblox #robloxstory #foryoupage #reels #inthistown
